@@ -97,6 +97,7 @@ projects.forEach(([date,title,description,ids],i)=>{
   body.className='detail'
   body.innerHTML='<p>'+description+'</p><h3>Compétence'+(ids.length>1?'s mobilisées':' mobilisée')+'</h3><ul>'+
     ids.map(id=>'<li><strong>C1.'+id+'</strong> '+skills[id]+'</li>').join('')+'</ul>'
+  if(art==='claude')body.innerHTML+='<div class="docs"><a href="https://maiwenn-jousset-carnet-slam.celestialmeadow66.chatgpt.site/">Découvrir ma première version</a></div>'
   if(art==='ptitpilot')body.innerHTML+='<div class="docs"><a href="'+repo+'blob/main/brief.md">Brief</a><a href="'+repo+'blob/main/plan.md">Plan de travail</a><a href="'+repo+'tree/main/preuves">Preuves</a></div>'
   if(art==='wannacry')body.innerHTML+='<div class="docs"><a href="#comparaison">Retrouver cette comparaison dans ma veille</a></div>'
   const id='tp-'+art
