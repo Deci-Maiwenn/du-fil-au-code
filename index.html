@@ -6,25 +6,39 @@
   <title>Maïwenn Jousset — Du fil au code</title>
   <meta name="description" content="Mon parcours de la petite enfance au développement, mes réalisations en BTS SIO SLAM à Lyon et mes projets personnels.">
   <link rel="preload" as="image" href="hero.png">
-  <link rel="stylesheet" href="style.css?v=13">
-  <script defer src="app.js?v=14"></script>
+  <link rel="stylesheet" href="style.css?v=15">
+  <script defer src="app.js?v=15"></script>
   <script defer src="regard.js?v=10"></script>
 </head>
 <body>
   <header id="bar">
     <a class="monogram" href="#accueil" aria-label="Maïwenn Jousset, accueil">M<span>J</span></a>
-    <div class="toplinks"><a href="#projets">Projets</a><a href="#contact">Contact</a>
+    <span id="where">Du fil au code</span>
+    <div class="toplinks"><a href="#bts">Réalisations</a><a href="#veille">Veille</a><a href="#contact">Contact</a>
       <button id="toggle" aria-expanded="false" aria-controls="menu">Menu<i></i></button>
     </div>
     <nav id="menu" aria-label="Chapitres" hidden>
-      <a href="#accueil">Accueil</a><a href="#parcours">Mon parcours</a>
-      <a href="#projets">P’titPilot</a><a href="#bts">Réalisations du BTS</a>
+      <a href="#accueil">Accueil</a>
+      <a href="#parcours"><span>01</span> Mon parcours</a>
+      <a href="#projets"><span>02</span> Mon projet phare</a>
+      <a href="#bts"><span>03</span> Mes réalisations en BTS</a>
       <button type="button" class="open-skills" aria-haspopup="dialog" aria-controls="synthese">Tableau des compétences</button>
-      <a href="#veille">Veille technologique</a>
-      <a href="#atelier">Mon atelier</a><a href="#contact">Contact</a>
+      <a href="#veille"><span>04</span> Ma veille technologique</a>
+      <div class="subnav"><a href="#veille">Cybersécurité</a><a href="#textile">IA et textile</a></div>
+      <a href="#atelier"><span>05</span> Mes projets personnels</a>
+      <a href="#contact"><span>06</span> Me contacter</a>
     </nav>
     <div id="progress"></div>
   </header>
+  <nav id="reel" aria-label="Fil des chapitres">
+    <a href="#accueil" data-short="Du fil au code"><span>Accueil</span></a>
+    <a href="#parcours" data-short="Parcours"><span>01 · Mon parcours</span></a>
+    <a href="#projets" data-short="Projet phare"><span>02 · Mon projet phare</span></a>
+    <a href="#bts" data-short="Réalisations"><span>03 · Mes réalisations en BTS</span></a>
+    <a href="#veille" data-short="Veille"><span>04 · Ma veille technologique</span></a>
+    <a href="#atelier" data-short="Projets personnels"><span>05 · Mes projets personnels</span></a>
+    <a href="#contact" data-short="Contact"><span>06 · Me contacter</span></a>
+  </nav>
   <main>
     <section id="accueil" aria-label="Accueil">
       <div class="fabric"><img alt="" src="hero.png" fetchpriority="high"><button aria-label="Découvrir le secret du fil" title="Un secret à découvrir" id="secret"></button></div>
@@ -32,8 +46,9 @@
         <p class="label">Portfolio &nbsp; / &nbsp; BTS SIO SLAM</p>
         <h1>Maïwenn<span>Jousset</span></h1>
         <p class="subtitle">Développeuse en formation à Lyon</p>
+        <p class="manifesto">Entre création textile et développement informatique, je construis mon avenir, une maille et une ligne de code à la fois.</p>
       </div>
-      <div class="foothero"><a class="scroll" href="#parcours"><i></i>Défiler</a>
+      <div class="foothero"><a class="scroll" href="#parcours"><i></i>Découvrir mon univers ↓</a>
         <div><a href="https://github.com/Deci-Maiwenn">GitHub</a><a href="https://www.linkedin.com/in/maiwenn-jousset/">LinkedIn</a></div>
       </div>
     </section>
@@ -67,8 +82,11 @@
       </div>
       <div class="story">
         <div class="reveal">
-          <p class="label">Mon parcours</p>
-          <h2>Du fil au code</h2>
+          <div class="chapter">
+            <div class="edition"><span class="number" aria-hidden="true">01</span>Chapitre 01<i></i></div>
+            <h2>Mon <span>parcours</span></h2>
+            <div class="signature">Du fil au code</div>
+          </div>
         </div>
         <ol class="timeline" aria-label="Les étapes de mon parcours">
           <li><details>
@@ -92,8 +110,12 @@
     </section>
     <section class="feature pad split" id="projets">
       <div class="reveal">
-        <p class="label">Projet de formation · Hackathon individuel</p>
-        <h2>P’titPilot</h2>
+        <div class="chapter">
+          <div class="edition"><span class="number" aria-hidden="true">02</span>Chapitre 02<i></i></div>
+          <h2>Mon projet <span>phare</span></h2>
+          <div class="signature">P’titPilot</div>
+          <div class="detail">Hackathon individuel · Une semaine</div>
+        </div>
         <p>En crèche, on notait les informations de la journée dans un classeur. Au moment de retrouver un détail pour le raconter aux parents, il fallait parfois feuilleter plusieurs pages.</p>
         <p>Pour mon premier hackathon, j’ai imaginé une application qui rassemble les transmissions et propose des idées d’activités. En une semaine, j’ai défini les priorités, organisé mon travail et créé une page de présentation avec une démo sur des données fictives.</p>
         <div class="actions"><a class="cta" href="https://ptitpilot.vercel.app/">Voir P’titPilot</a><a class="under" href="https://github.com/Deci-Maiwenn/ptitpilot">Code source</a></div>
@@ -119,8 +141,12 @@
           </svg>
         </div>
       </div>
-      <div class="reveal"><p class="label">BTS SIO · Option SLAM</p>
-      <h2>Réalisations en formation</h2>
+      <div class="reveal">
+      <div class="chapter">
+        <div class="edition"><span class="number" aria-hidden="true">03</span>Chapitre 03<i></i></div>
+        <h2>Mes réalisations <span>en BTS</span></h2>
+        <div class="signature">De la théorie à la pratique</div>
+      </div>
       <div class="skills-intro">
         <p>Choisis une réalisation pour découvrir les compétences mobilisées.</p>
         <button type="button" class="open-skills" aria-haspopup="dialog" aria-controls="synthese">
@@ -136,8 +162,12 @@
       <article aria-labelledby="titre-veille">
       <div class="watch-cover reveal">
         <div class="watch-title">
-          <p class="label">Veille technologique · Cybersécurité</p>
-          <h2 id="titre-veille">Sous surveillance</h2>
+          <div class="chapter">
+            <div class="edition"><span class="number" aria-hidden="true">04</span>Chapitre 04<i></i></div>
+            <h2 id="titre-veille">Ma veille <span>technologique</span></h2>
+            <div class="signature">Sous surveillance</div>
+            <div class="topics"><a href="#veille" aria-current="true">Cybersécurité</a><a href="#textile">IA et textile</a></div>
+          </div>
         </div>
         <div class="iris" aria-hidden="true">
           <div class="eye-art">
@@ -173,7 +203,9 @@
       <article id="textile" aria-labelledby="titre-textile">
         <div class="watch-cover reveal">
           <div class="watch-title">
-            <p class="label">Veille technologique · IA et textile</p>
+            <div class="continuation"><a href="#veille">04 &nbsp; / &nbsp; Ma veille technologique</a>
+              <div class="topics"><a href="#veille">Cybersécurité</a><a href="#textile" aria-current="true">IA et textile</a></div>
+            </div>
             <h2 id="titre-textile">La maille numérique</h2>
           </div>
           <div class="weaver" aria-hidden="true">
@@ -221,8 +253,11 @@
     </section>
     <section id="atelier" class="pad split">
       <div class="reveal">
-        <p class="label">Mon atelier · Projet personnel</p>
-        <h2>Maille après maille</h2>
+        <div class="chapter">
+          <div class="edition"><span class="number" aria-hidden="true">05</span>Chapitre 05<i></i></div>
+          <h2>Mes projets <span>personnels</span></h2>
+          <div class="signature">Maille après maille</div>
+        </div>
         <p>Quand j’imagine un motif, je veux savoir à quoi il ressemblera une fois tricoté. J’ai donc commencé à coder un éditeur de grilles en JavaScript. Le défi qui m’occupe en ce moment, c’est d’aligner les couleurs avec chaque maille d’une vraie texture de laine.</p>
         <p>Voici une petite grille à essayer ici. Clique sur les mailles pour composer ton motif.</p>
       </div>
@@ -233,8 +268,11 @@
     </section>
     <footer id="contact" class="pad">
       <div class="reveal">
-        <p class="label">Contact · Lyon</p>
-        <h2>Échangeons</h2>
+        <div class="chapter">
+          <div class="edition"><span class="number" aria-hidden="true">06</span>Chapitre 06<i></i></div>
+          <h2>Me <span>contacter</span></h2>
+          <div class="signature">Échangeons</div>
+        </div>
         <a class="email" href="mailto:maiwennjousset@gmail.com">maiwennjousset@gmail.com</a>
       </div>
       <div class="end"><a href="https://github.com/Deci-Maiwenn">GitHub</a><a href="https://www.linkedin.com/in/maiwenn-jousset/">LinkedIn</a><a href="#accueil">Retour en haut</a></div>

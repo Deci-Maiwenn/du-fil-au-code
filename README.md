@@ -16,11 +16,11 @@ En crèche, je devais parfois feuilleter plusieurs pages d’un classeur pour re
 
 ### Maille après maille
 
-Dans la rubrique **Mon atelier**, on peut colorer des mailles directement sur la page. Cet échantillon interactif donne un aperçu de mon projet d’éditeur de grilles. Le défi qui m’intéresse est de représenter le rendu du fil une fois le motif tricoté.
+Dans la rubrique [**Mes projets personnels**](https://deci-maiwenn.github.io/du-fil-au-code/#atelier), on peut colorer des mailles directement sur la page. Cet échantillon interactif donne un aperçu de mon projet d’éditeur de grilles. Le défi qui m’intéresse est de représenter le rendu du fil une fois le motif tricoté.
 
 ## Mon parcours en BTS
 
-La rubrique **Réalisations en formation** rassemble mes travaux pratiques par ordre chronologique. Le tableau des compétences permet de choisir une compétence de l’épreuve E5 et d’ouvrir les fiches des projets associés.
+La rubrique [**Mes réalisations en BTS**](https://deci-maiwenn.github.io/du-fil-au-code/#bts) rassemble mes travaux pratiques par ordre chronologique. Le tableau des compétences permet de choisir une compétence de l’épreuve E5 et d’ouvrir les fiches des projets associés.
 
 Ma veille technologique suit deux sujets qui m’intriguent. Comment distinguer un rançongiciel d’une attaque qui cherche à détruire des données ? Et comment passer d’une photo de tricot à des instructions pour une machine ?
 

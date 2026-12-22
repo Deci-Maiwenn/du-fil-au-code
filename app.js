@@ -251,7 +251,43 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){show(
 document.addEventListener('focusin',e=>{if(!$('#bar').contains(e.target))show(false)})
 const motion=matchMedia('(prefers-reduced-motion: reduce)')
 const fabric=$('.fabric'),bar=$('#bar'),progress=$('#progress')
+// L’accueil et les six chapitres suivent l’ordre du fil. Les deux sujets de veille partagent le même repère.
+const reel=$('#reel'), where=$('#where')
+const chapterLinks=[...reel.querySelectorAll('a')].map(dot=>({
+  dot, section:$(dot.hash), item:menu.querySelector(':scope > a[href="'+dot.hash+'"]')
+}))
+let currentChapter=-1
+function updateChapter(){
+  const last=chapterLinks.length-1
+  let index=last
+  if(scrollY+innerHeight<document.documentElement.scrollHeight-4){
+    while(index>0 && chapterLinks[index].section.getBoundingClientRect().top>innerHeight*.36)index--
+  }
+  if(index===currentChapter)return
+  currentChapter=index
+  const {dot,section}=chapterLinks[index]
+  where.textContent=dot.dataset.short
+  if(index){
+    const number=document.createElement('b')
+    number.textContent=String(index).padStart(2,'0')
+    where.prepend(number,' ')
+  }
+  reel.style.setProperty('--pos',index/last)
+  reel.classList.toggle('pale',section.id==='atelier')
+  chapterLinks.forEach(({dot,item},i)=>{
+    for(const link of [dot,item]){
+      if(i===index)link.setAttribute('aria-current','location')
+      else link.removeAttribute('aria-current')
+    }
+  })
+}
+const titleObserver=new IntersectionObserver(entries=>{
+  for(const entry of entries)entry.target.classList.toggle('threaded',entry.isIntersecting)
+},{threshold:.12})
+document.querySelectorAll('.chapter').forEach(title=>titleObserver.observe(title))
+
 function scrollPage(){
+  updateChapter()
   bar.classList.toggle('solid',scrollY>42)
   progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/(document.documentElement.scrollHeight-innerHeight)))+')'
   fabric.style.setProperty('--shift',(motion.matches?0:Math.min(innerHeight,scrollY)*.18)+'px')
